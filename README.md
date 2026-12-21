@@ -2,6 +2,8 @@
 
 <p align="center"><strong>Your memory, your database, any agent.</strong></p>
 
+> **Status, December 2026:** I no longer use ContemPlace in this form. It was an intensive trial of working with an agent, and it changed my own systems. What I use now (headless Obsidian with an MCP server and a Telegram bot, running on a VPS) descends from it, and I still use the idea often.
+
 A commonplace book that auto-gardens into an MCP-connected knowledge base. Capture idea fragments from any interface — the system structures, embeds, and links them into a searchable graph in Postgres you own.
 
 Here's a fresh Claude.ai session — no context pasted, no re-explaining. The agent queries your knowledge base via MCP:
